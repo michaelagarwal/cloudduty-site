@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CloudDuty</title>
+  <meta name="description" content="CloudDuty is on a journey to build intuitive, user-driven mobile apps.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☁️</text></svg>">
+  <style>
+    :root {
+      --bg: #f7f8fb;
+      --surface: #ffffff;
+      --text: #14161c;
+      --muted: #5d6472;
+      --border: #e3e6ee;
+      --accent: #3b5bfd;
+      --accent-soft: #eaeefe;
+      --dashed: #c9cfdc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e1015;
+        --surface: #171a21;
+        --text: #eef0f5;
+        --muted: #9aa2b2;
+        --border: #262a34;
+        --accent: #7b93ff;
+        --accent-soft: #1d2340;
+        --dashed: #363b48;
+      }
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+    header { padding: 28px 0; }
+    .logo { font-weight: 700; font-size: 1.25rem; letter-spacing: -0.01em; }
+    .logo span { color: var(--accent); }
+
+    .hero { padding: 72px 0 64px; text-align: center; }
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .hero h1 em { font-style: normal; color: var(--accent); }
+
+    section h2 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    /* Featured app */
+    .featured {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      text-decoration: none;
+      color: inherit;
+      transition: transform .15s ease, border-color .15s ease;
+    }
+    .featured:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .app-icon {
+      flex: none;
+      width: 72px; height: 72px;
+      border-radius: 18px;
+      display: grid; place-items: center;
+      font-weight: 800; font-size: 1.5rem;
+      color: #fff;
+      background: linear-gradient(135deg, #3b5bfd, #8a5cff);
+    }
+    .featured h3 { font-size: 1.4rem; }
+    .featured p { color: var(--muted); }
+    .featured .link { color: var(--accent); font-weight: 600; margin-top: 4px; display: inline-block; }
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem; font-weight: 600;
+      padding: 2px 10px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent);
+      margin-left: 8px; vertical-align: middle;
+    }
+
+    /* Upcoming apps grid */
+    .upcoming { margin-top: 56px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .card {
+      border: 1.5px dashed var(--dashed);
+      border-radius: 16px;
+      padding: 22px;
+      min-height: 120px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card h3 { font-size: 1.05rem; }
+    .card p { color: var(--muted); font-size: 0.85rem; }
+
+    footer {
+      margin-top: 80px;
+      padding: 32px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.85rem;
+      text-align: center;
+    }
+
+    @media (max-width: 760px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+      .hero { padding: 40px 0 44px; }
+    }
+    @media (max-width: 480px) {
+      .grid { grid-template-columns: 1fr; }
+      .featured { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">Cloud<span>Duty</span></div>
+    </header>
+
+    <section class="hero">
+      <h1>CloudDuty is on a journey to build <em>intuitive, user-driven</em> mobile apps.</h1>
+    </section>
+
+    <section>
+      <h2>Our first app</h2>
+      <a class="featured" href="https://66reminders.com" target="_blank" rel="noopener">
+        <div class="app-icon">66</div>
+        <div>
+          <h3>66 Reminders <span class="badge">Live</span></h3>
+          <p>Our first app is out. Take a look.</p>
+          <span class="link">66reminders.com →</span>
+        </div>
+      </a>
+    </section>
+
+    <section class="upcoming">
+      <h2>Coming soon</h2>
+      <div class="grid">
+        <div class="card"><h3>66 Services</h3><p>Coming soon</p></div>
+        <div class="card"><h3>Reading Queue</h3><p>Coming soon</p></div>
+        <div class="card"><h3>SimpleBnB</h3><p>Coming soon</p></div>
+        <div class="card"><h3>App #5</h3><p>Coming soon</p></div>
+        <div class="card"><h3>App #6</h3><p>Coming soon</p></div>
+        <div class="card"><h3>App #7</h3><p>Coming soon</p></div>
+        <div class="card"><h3>App #8</h3><p>Coming soon</p></div>
+        <div class="card"><h3>App #9</h3><p>Coming soon</p></div>
+        <div class="card"><h3>App #10</h3><p>Coming soon</p></div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="y">2026</span> CloudDuty.io
+    </footer>
+  </div>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
